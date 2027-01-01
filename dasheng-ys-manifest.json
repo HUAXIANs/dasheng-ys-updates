@@ -1,0 +1,20 @@
+{
+  "product": "dasheng-yuanshen-main",
+  "brand": "原神·大圣",
+  "short": "YS-DASHENG",
+  "card_prefix": "YSDS-",
+  "version": "7.3.0.29",
+  "tag": "v7.3.0-r29",
+  "published_at": "2027-01-01T06:19:05Z",
+  "asset_name": "DaShengYS.exe",
+  "asset_size_bytes": 9588224,
+  "asset_sha256": "324E489537D4CF8443920250753C9E7554FE716C157F0D8B5FCB0EB220550F61",
+  "core_dll_name": "ts_core.dll",
+  "core_dll_size_bytes": 447488,
+  "core_dll_sha256": "717F3ED585D45F3FC3212B499EB56D7F7401EB8EE9D99E3B4F3B239E22B4E759",
+  "portable_bundle_name": "DaShengYS_v7.3.0-r29_Portable.zip",
+  "portable_bundle_size_bytes": 9156510,
+  "portable_bundle_sha256": "86560A03802C98CC9D8278F2580B04197B5C4B3CA1D74DF047C15236AF7EB94F",
+  "download_url": "https://github.com/HUAXIANs/dasheng-ys-updates/releases/download/v7.3.0-r29/DaShengYS.exe",
+  "bundle_download_url": "https://github.com/HUAXIANs/dasheng-ys-updates/releases/download/v7.3.0-r29/DaShengYS_v7.3.0-r29_Portable.zip"
+}
