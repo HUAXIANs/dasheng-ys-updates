@@ -1,0 +1,18 @@
+{
+  "product": "dasheng-yuanshen-main",
+  "brand": "原神·大圣",
+  "short": "YS-DASHENG",
+  "card_prefix": "YSDS-",
+  "version": "7.3.0.31",
+  "tag": "v7.3.0-r31",
+  "published_at": "2027-01-01T08:55:21Z",
+  "payload_architecture": "zero-local-dll-cloud-encrypted-ram-vault",
+  "asset_name": "DaShengYS.exe",
+  "asset_size_bytes": 12225024,
+  "asset_sha256": "31730A31CEE6CE7830570230374DF1FCA534C5A8C26A9A4C0BEF6223F10C0158",
+  "portable_bundle_name": "DaShengYS_v7.3.0-r31_Portable.zip",
+  "portable_bundle_size_bytes": 11540938,
+  "portable_bundle_sha256": "406C0F425514546C2BFC359ECB625BCA4EF5DE098DC249E31788262A433C44F4",
+  "download_url": "https://github.com/HUAXIANs/dasheng-ys-updates/releases/download/v7.3.0-r31/DaShengYS.exe",
+  "bundle_download_url": "https://github.com/HUAXIANs/dasheng-ys-updates/releases/download/v7.3.0-r31/DaShengYS_v7.3.0-r31_Portable.zip"
+}
